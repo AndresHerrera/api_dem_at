@@ -1,0 +1,25 @@
+{
+  "name": "api-dem-elevation",
+  "version": "1.0.0",
+  "description": "API REST para obtener valores de elevación desde archivos GeoTIFF",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "geotiff",
+    "elevation",
+    "api",
+    "rest"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "geotiff": "^2.0.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  }
+}
+
